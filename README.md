@@ -1,31 +1,32 @@
-# 💫 About Me:
-🛠 I’m currently working on:<br>Enhancing scalable ServiceNow applications and building full-stack mobile solutions using React.js, React Native, and Firebase.<br><br>🤝 I’m looking to collaborate on:<br>Projects that solve real-world problems—especially in productivity tech, workflow automation, or customer experience.<br><br>🙋‍♂️ I’m looking for help with:<br>Refining cloud deployment strategies and integrating AI features into production-ready mobile apps.<br><br>🧠 I’m currently learning:<br>Advanced ServiceNow architecture patterns, secure REST API design, and performance optimization techniques.<br><br>💬 Ask me about:<br>Custom UI development in ServiceNow, mobile app development pipelines, and delivering MVPs on tight timelines.
+# Yash Wani
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/yash-wani-b4683b180/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Yashw118@gmail.com) 
+I'm a client solutions engineer and team lead at AIMECH USA, working with LG Energy Solution in Holland, Michigan. I'm the client's first point of contact for 15 to 30 machine-vision issues a day. Before this I built ServiceNow integrations at Tenon Software.
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+Case studies, demo videos and my résumé are at **[yashwani.dev](https://yashwani.dev)**. You can also reach me on [LinkedIn](https://www.linkedin.com/in/ywani118/) or by [email](mailto:yashw118@gmail.com).
 
-🛠️ GitHub Activity Overview
-While much of my recent development work has been within private repositories for clients and internship projects, this chart reflects my public contributions and personal learning projects. I’m continuously building, contributing, and leveling up my skills through hands-on practice.
+## Selected work
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+**BarHop** ([live app](https://gobarhop.app), [case study](https://yashwani.dev/work/barhop))<br>
+A bar-crawl planner where a group shares one link and sees each other live on a map. It's in a pilot with a Denver pub-crawl company. When I load-tested it with 50 simulated phones, only 6 of 749 position updates got through, because every phone was writing to the same document. I gave each person their own document and all 749 arrived.<br>
+`React` `TypeScript` `Firebase` `Mapbox`
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**JARVIS** ([demo video](https://yashwani.dev/#demos))<br>
+My personal assistant. It plans my day around my calendar, workouts and meals, then sends reminders I can answer with one tap. Python decides when to message me and Claude writes the wording. If Claude is down, a plain version still goes out.<br>
+`Python` `Claude API` `SQLite` `Docker`
 
-<!--
-**y-wani/y-wani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Knowledge System** ([case study](https://yashwani.dev/work/knowledge-system))<br>
+Offline search across more than 1,100 logs and PDF manuals, built for a secure site with no internet access.<br>
+`Python` `JavaScript`
 
-Here are some ideas to get you started:
+**Bridgeview** ([live demo](https://disstock-d009a.web.app/), [case study](https://yashwani.dev/work/bridgeview))<br>
+Turns an agency's internal Asana projects into dashboards its clients can read. It cut reporting time by about 80% in testing.<br>
+`React` `TypeScript` `Firebase` `OAuth 2.0`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my recent code is in private repositories, so the case studies are the best way to see how I work.
+
+## Background
+
+- **Certification:** ServiceNow Certified System Administrator, August 2026
+- **Education:** B.S. in Computer Science, The Ohio State University, 2025
+- **Day to day:** TypeScript, Python, React, Next.js, Node.js, REST APIs, Firebase, Postgres, ServiceNow
+- **Spoken languages:** English, Hindi, Marathi
